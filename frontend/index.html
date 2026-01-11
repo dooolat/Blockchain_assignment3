@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Week 4 Token dApp</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="row">
+        <h2>Week 4 Token dApp</h2>
+        <button id="btnConnect">Connect Wallet</button>
+      </div>
+
+      <div class="grid">
+        <div>
+          <div class="label">Network</div>
+          <div id="network" class="value">Not connected</div>
+        </div>
+        <div>
+          <div class="label">Account</div>
+          <div id="account" class="value">Not connected</div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="grid">
+        <div>
+          <div class="label">Token</div>
+          <div id="tokenMeta" class="value">N/A</div>
+        </div>
+        <div>
+          <div class="label">Your Balance</div>
+          <div id="balance" class="value">N/A</div>
+          <button id="btnRefresh" class="secondary">Refresh Balance</button>
+        </div>
+      </div>
+
+      <hr />
+
+      <h3>Transfer</h3>
+      <div class="form">
+        <label class="label" for="to">Recipient Address</label>
+        <input id="to" type="text" placeholder="0x..." autocomplete="off" />
+
+        <label class="label" for="amount">Amount</label>
+        <input id="amount" type="text" placeholder="e.g., 1.5" autocomplete="off" />
+
+        <div class="row">
+          <button id="btnEstimate" class="secondary">Estimate Gas</button>
+          <button id="btnTransfer">Transfer</button>
+        </div>
+
+        <div class="panel">
+          <div class="label">Gas estimate (success)</div>
+          <div id="gasOk" class="value">N/A</div>
+          <div class="label">Gas estimate (expected fail)</div>
+          <div id="gasFail" class="value">N/A</div>
+        </div>
+      </div>
+
+      <hr/>
+
+      <h3>Live Transfer Events</h3>
+      <div id="events" class="events"></div>
+
+      <p id="status" class="status"></p>
+    </div>
+  </div>
+
+  <script type="module"
+

@@ -1,0 +1,26 @@
+# Node
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.turbo/
+**/.next/
+
+# Hardhat
+**/cache/
+**/artifacts/
+
+# Env / secrets
+**/.env
+**/.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Temp
+*.tmp
+*.temp
+~$*.docx
